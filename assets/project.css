@@ -797,3 +797,26 @@ p + p {
 .contact-panel :focus-visible {
   outline-color: #e9c9b4;
 }
+
+/* Clear client roles within the shared consulting period. */
+.engagement + .engagement {
+  margin-top: 1.8rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+.engagement h4 {
+  font-size: 1.125rem;
+  color: var(--green);
+  margin: 0 0 0.3rem;
+}
+.engagement .job {
+  margin-block: 0.25rem;
+}
+.engagement-links {
+  font-size: 0.9rem;
+}
+.scope-line {
+  font-weight: 600;
+  max-width: 65ch;
+  margin-block: 1rem;
+}

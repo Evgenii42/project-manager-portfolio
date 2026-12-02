@@ -31,7 +31,7 @@ export const EVENTS = [
   "project_cta_click",
 ];
 export const QUEUE_MAX = 20;
-export const FAQ_MAX = 5;
+export const FAQ_MAX = 7;
 export const CHOICE = "project_portfolio_analytics_v1";
 export function campaign(search) {
   const p = new URLSearchParams(search);
