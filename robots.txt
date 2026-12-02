@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /project-manager-portfolio/
+Sitemap: https://evgenii42.github.io/project-manager-portfolio/sitemap.xml

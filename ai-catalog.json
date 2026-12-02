@@ -1,0 +1,193 @@
+{
+  "schemaVersion": "1.0",
+  "name": "Evgenii Zaitsev Project Portfolio",
+  "description": "PMP, CSM, project and delivery experience",
+  "url": "https://evgenii42.github.io/project-manager-portfolio/",
+  "resources": [
+    {
+      "name": "Samolet: requirements, QA and CRM delivery",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/samolet-delivery/",
+      "type": "text/html"
+    },
+    {
+      "name": "Samolet: an analytics tool before an analyst joined",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/samolet-analytics/",
+      "type": "text/html"
+    },
+    {
+      "name": "Samolet: aligning a concept with stakeholders",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/samolet-sales-story/",
+      "type": "text/html"
+    },
+    {
+      "name": "Samolet: planning a bounded pilot",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/samolet-sales-pilot/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: website migration and domain cutover",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-web-migration/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: guest workflows from requirements to publication",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-first-value/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: web prototypes, checks and releases",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-web-prototypes/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: team coordination and two app releases",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk/",
+      "type": "text/html"
+    },
+    {
+      "name": "WinLab: agreeing assortment requirements",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/winlab-assortment/",
+      "type": "text/html"
+    },
+    {
+      "name": "WinLab: securing vendor priority",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/winlab-checkout/",
+      "type": "text/html"
+    },
+    {
+      "name": "WinLab: 1C reporting through a test launch",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/winlab-reporting/",
+      "type": "text/html"
+    },
+    {
+      "name": "Kickidler: delivery diagnosis and improvements",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/kickidler/",
+      "type": "text/html"
+    },
+    {
+      "name": "Statcontrol: managing industrial projects",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/statcontrol/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: continuing after a team change",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-team/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: setting a pace with limited resources",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-community/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: research as preparation for an MVP",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-discovery/",
+      "type": "text/html"
+    },
+    {
+      "name": "NeuroCity: project office and client delivery model",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/neurocity-product-core/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: ownership and volunteer team motivation",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-culture/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: revisiting scope and workstreams",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ecosystem/",
+      "type": "text/html"
+    },
+    {
+      "name": "TAPL: shaping and testing a concept before release",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-tapl/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: organising knowledge collection and search",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-rag/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: an article preparation and review workflow",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-articles/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: staged preparation of learning materials",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-courses/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: video assembly with human quality control",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-video/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: a prototype for adapting content to platforms",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-social/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: review checkpoints for audio preparation",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-audio/",
+      "type": "text/html"
+    },
+    {
+      "name": "Decision Matrix: coordinating an app release",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-dm-product/",
+      "type": "text/html"
+    },
+    {
+      "name": "Statcontrol: a proposal for roles and responsibilities",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/statcontrol-founder-bottleneck/",
+      "type": "text/html"
+    },
+    {
+      "name": "Statcontrol: project costs, risks and schedules",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/statcontrol-economics-risks/",
+      "type": "text/html"
+    },
+    {
+      "name": "Kickidler: planning, requirements and quality",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/kickidler-delivery-system/",
+      "type": "text/html"
+    },
+    {
+      "name": "Kickidler: supporting a team through change",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/kickidler-team-development/",
+      "type": "text/html"
+    },
+    {
+      "name": "Specifications and verification in AI-assisted delivery",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/ai-sdd-workflow/",
+      "type": "text/html"
+    },
+    {
+      "name": "AI agents: organising development and independent review",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/ai-agent-orchestration/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: separating automation from model tasks",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-model-routing/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: assessing production costs before expansion",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-video-economics/",
+      "type": "text/html"
+    },
+    {
+      "name": "Limited budget: selecting tools and scope",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/product-without-budget/",
+      "type": "text/html"
+    },
+    {
+      "name": "EmTalk: a prototype workflow for scripts and scenes",
+      "url": "https://evgenii42.github.io/project-manager-portfolio/en/cases/emtalk-ai-story-lab/",
+      "type": "text/html"
+    }
+  ]
+}
